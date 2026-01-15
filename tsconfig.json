@@ -19,7 +19,7 @@
       }
     ],
     "paths": {
-      "import { SalesAgent } from '@/agents/sales';import { openAIService } from '@/services/ai/openai';import { VoiceProcessor } from '@/voice/processor';import { ConversationState } from '@/conversation/state';@/*": ["./src/*"]
+      "@/*": ["./src/*"]
     }
   },
   "include": [
